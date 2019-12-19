@@ -16,6 +16,7 @@
 """Fully supervised training.
 """
 
+import utils.session
 import functools
 import os
 
